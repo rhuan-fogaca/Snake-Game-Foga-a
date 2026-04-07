@@ -1,0 +1,5 @@
+Jogador;960
+robo;835
+rhuan;775
+Jogador;710
+Jogador;545
